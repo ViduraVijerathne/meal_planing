@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "218298759546",
+    "project_id": "hardware-916c2",
+    "storage_bucket": "hardware-916c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218298759546:android:6c9703a368e96404b77ec3",
+        "android_client_info": {
+          "package_name": "com.vidura.meal_planing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0eo_a3ysh4ym6Dnpyo2fbA8rHwbvk6Rc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
